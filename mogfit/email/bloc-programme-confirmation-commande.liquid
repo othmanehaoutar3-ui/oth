@@ -1,0 +1,59 @@
+{% comment %} MOGFIT : bloc programme 30 jours, affiché seulement si la commande contient le Kit MOGFIT Home Gym {% endcomment %}
+{% assign mogfit_kit = false %}
+{% for line in line_items %}{% if line.title contains 'Kit MOGFIT' %}{% assign mogfit_kit = true %}{% endif %}{% endfor %}
+{% if mogfit_kit %}
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;margin:24px 0;border-collapse:collapse;">
+  <tr>
+    <td align="center">
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:560px;width:100%;background:#000000;border-radius:6px;border-collapse:separate;">
+        <tr>
+          <td align="center" style="padding:28px 28px 8px;">
+            <img src="https://cdn.shopify.com/s/files/1/1034/1046/7190/files/eb45777e-8665-40c2-b6f5-68503444fcef.png" width="120" alt="MOGFIT" style="display:block;width:120px;max-width:120px;height:auto;border:0;">
+          </td>
+        </tr>
+        <tr>
+          <td align="center" style="padding:0 28px;">
+            <p style="margin:0 0 10px;display:inline-block;background:#2B44FF;color:#ffffff;font-family:Arial,Helvetica,sans-serif;font-size:11px;font-weight:bold;letter-spacing:2px;text-transform:uppercase;padding:5px 10px;border-radius:3px;">Ton bonus offert</p>
+            <h2 style="margin:6px 0 0;color:#ffffff;font-family:Impact,'Arial Black',Arial,sans-serif;font-size:32px;line-height:34px;font-weight:normal;text-transform:uppercase;letter-spacing:0.5px;">Ton programme<br><span style="color:#2B44FF;">30 jours</span> est prêt</h2>
+            <p style="margin:14px 0 0;color:#c9ccd4;font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:22px;">Pendant que ton kit arrive, prépare-toi : tout est dedans.</p>
+          </td>
+        </tr>
+        <tr>
+          <td style="padding:20px 28px 4px;">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;">
+              <tr>
+                <td width="28" valign="top" style="color:#2B44FF;font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;padding:0 0 10px;">✓</td>
+                <td style="color:#ffffff;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:20px;padding:0 0 10px;"><b>30 jours de séances</b> avec ton kit, pour débutant, intermédiaire ou confirmé</td>
+              </tr>
+              <tr>
+                <td width="28" valign="top" style="color:#2B44FF;font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;padding:0 0 10px;">✓</td>
+                <td style="color:#ffffff;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:20px;padding:0 0 10px;"><b>16 exercices expliqués</b> pour tout le corps</td>
+              </tr>
+              <tr>
+                <td width="28" valign="top" style="color:#2B44FF;font-family:Arial,Helvetica,sans-serif;font-size:16px;font-weight:bold;padding:0 0 10px;">✓</td>
+                <td style="color:#ffffff;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:20px;padding:0 0 10px;"><b>Alimentation petit budget</b> : liste de courses, menus et recettes</td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td align="center" style="padding:14px 28px 10px;">
+            <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="border-collapse:separate;">
+              <tr>
+                <td align="center" bgcolor="#2B44FF" style="border-radius:3px;">
+                  <a href="https://cdn.shopify.com/s/files/1/1034/1046/7190/files/MOGFIT-Programme-30-jours.pdf" target="_blank" style="display:inline-block;padding:16px 30px;font-family:Impact,'Arial Black',Arial,sans-serif;font-size:18px;letter-spacing:1px;text-transform:uppercase;color:#ffffff;text-decoration:none;border-radius:3px;">Télécharger mon programme</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td align="center" style="padding:10px 28px 28px;">
+            <p style="margin:0;color:#a9aebb;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:18px;">Astuce : enregistre le PDF sur ton téléphone pour l'avoir pendant tes séances.<br>Les exercices en vidéo sur TikTok <b style="color:#ffffff;">@mogfit</b>.</p>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+{% endif %}
